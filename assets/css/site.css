@@ -103,13 +103,14 @@ body.menu-open .menu .lang{border:0;font-size:16px;font-weight:500;text-align:le
 
 /* hero početna: fotografija u okviru + kartica */
 .hero{position:relative;width:var(--panel);margin:10px auto 0}
-.hero-img{border-radius:28px;height:min(42svh,420px)}
+.hero-img{border-radius:28px;height:min(58svh,540px)}
 .hero-img img{object-position:72% 50%}
 @media (min-width:900px){.hero-img img{object-position:60% 50%}}
 .hero-card{position:relative;margin:-64px 10px 0;background:var(--card);border-radius:24px;padding:26px 22px 28px;display:grid;gap:14px;box-shadow:0 18px 40px -28px rgba(19,21,18,.35)}
 .hero h1{font-size:clamp(34px,10.5vw,52px);line-height:.98;letter-spacing:-.045em}
 .hero-card p{font-size:clamp(18px,4.8vw,19px);line-height:1.45;color:var(--muted);max-width:34ch}
-@media (max-width:899px) and (max-height:720px){.hero-img{height:34svh}}
+@media (max-width:899px) and (max-height:720px){.hero-img{height:48svh}}
+@media (max-width:899px){.hero-card{margin-top:-48px;padding:24px 22px 26px}.hero-card p{display:none}.choose{padding-top:64px}}
 @media (min-width:900px){
   .hero-img{height:min(calc(100svh - 100px),760px);min-height:560px}
   .hero-card{position:absolute;left:28px;bottom:28px;margin:0;width:min(700px,56%);padding:36px 40px 38px;border-radius:28px;gap:18px}
