@@ -1,0 +1,14 @@
+# Na GitHub ide samo sajt. Interne beleške, originali, alati i screenshotovi ostaju lokalno.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/404.html
+!/*.html
+!/en/
+!/assets/
+!/favicon.svg
+!/robots.txt
+!/sitemap.xml
+/assets/img/manifest.json
+/assets/img/mapa.json

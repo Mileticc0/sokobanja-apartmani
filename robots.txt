@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /predlozi/
+Disallow: /_alati/
+
+Sitemap: https://DOMEN-OD-KLIJENTA.rs/sitemap.xml
